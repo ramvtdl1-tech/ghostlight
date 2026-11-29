@@ -45,3 +45,7 @@ Ghostlight began as a standalone Kiroween project in November 2026. This entry r
 4:15–4:40: Show Forge manifest and tests; disclose reused standalone concept and current limits.
 
 Do not record a mock API path as though it were a live integration.
+
+## Deployment verification update
+
+Forge production deployment and Jira/Confluence installation succeeded on November 29, 2026. Live UI verification is blocked by `ERR_NAME_NOT_RESOLVED` for the generated Forge CDN hostname. End-to-end API behavior is still unverified. No public distribution link has been generated. Do not submit as complete until the DNS/loading issue, live walkthrough, distribution and demo video are resolved.

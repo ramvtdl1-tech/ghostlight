@@ -79,3 +79,15 @@ API writes are not automatically retried. Jira/Confluence may succeed before per
 Issue creation currently supports standard projects whose additional required fields have defaults or are not required. Complex field configurations need custom field controls before production rollout. Issue types and spaces are limited to the first API page. Confluence functionality requires the app and the user to have the necessary cross-product access on the same site; this must be verified during installation.
 
 All app data remains within Forge storage and Atlassian APIs. No external egress, API tokens or customer data are embedded in Custom UI. Requests use asUser so product permissions apply.
+
+## Deployment update — November 29, 2026
+
+Registered app: 9375a2c9-92c1-4725-abf6-a195e379fba7. `forge lint` passes. Version 2.0.0 deployed successfully to development and production. Production installed successfully in both Jira and Confluence on the official demo site `one-atlas-stha.atlassian.net` (expires February 27, 2027). No payment method was added.
+
+Installed Jira app: https://one-atlas-stha.atlassian.net/jira/apps/9375a2c9-92c1-4725-abf6-a195e379fba7/6df4125d-a4db-4cd5-ae95-eeb1a032c2df
+
+Installed Confluence app: https://one-atlas-stha.atlassian.net/wiki/apps/9375a2c9-92c1-4725-abf6-a195e379fba7/6df4125d-a4db-4cd5-ae95-eeb1a032c2df/ghostlight
+
+Live acceptance testing is BLOCKED, not passed. The browser reaches Jira and lists Ghostlight, but the Forge Custom UI iframe times out. Opening its observed CDN asset URL reports `net::ERR_NAME_NOT_RESOLVED` for the generated `cdn.prod.atlassian-dev.net` hostname. Forge runtime logs contained no invocations. Resolve the asset DNS/network failure, then run the acceptance walkthrough above. Distribution remains Not sharing; these installed-site URLs are not a public judge installation link.
+
+Earlier pending-registration/deployment paragraphs are historical; this update supersedes them.
