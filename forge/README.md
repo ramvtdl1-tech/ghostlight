@@ -16,7 +16,7 @@ This is a separate Forge implementation of Ghostlight, targeting **Apps for Soft
 
 UI bundle builds successfully. Nine Forge tests and fourteen original application tests pass. Forge tests cover lifecycle, account isolation, revoked source permissions, completion gates, issue types, escaping, partial-write reporting and real SDK resolver wiring.
 
-Production version 2.1.0 is installed in Jira and Confluence. On November 29, 2026 the live app read seeded issue ITS-6264, persisted a rehearsal/timeline/review, created follow-up ITS-6265 and published Confluence page 3244034. Cross-user and revoked-permission cases are covered by injected tests, not live second-user testing. Public distribution and the submission video remain pending.
+Production version 2.1.0 is installed in Jira and Confluence. On November 29, 2026 the live app read seeded issue ITS-6264, persisted a rehearsal/timeline/review, created follow-up ITS-6265 and published Confluence page 3244034. Cross-user and revoked-permission cases are covered by injected tests, not live second-user testing. Public distribution is enabled for Jira and Confluence; the submission video remains pending.
 
 ## Local build
 
@@ -88,4 +88,4 @@ Installed Jira app: https://one-atlas-stha.atlassian.net/jira/apps/9375a2c9-92c1
 
 Installed Confluence app: https://one-atlas-stha.atlassian.net/wiki/apps/9375a2c9-92c1-4725-abf6-a195e379fba7/6df4125d-a4db-4cd5-ae95-eeb1a032c2df/ghostlight
 
-Live acceptance testing succeeded for Jira context, exercise persistence, timeline/review, follow-up creation and Confluence publishing. The earlier CDN DNS failure was resolved. The live SDK import failure was corrected and regression tested. Distribution remains Not sharing; installed-site URLs are not a public judge installation link.
+Live acceptance testing succeeded for Jira context, exercise persistence, timeline/review, follow-up creation and Confluence publishing. The earlier CDN DNS failure was resolved. The live SDK import failure was corrected and regression tested. Distribution is enabled for Jira and Confluence. The actual signed both-product installation link is saved in the Devpost story and private judge field. Installed-site URLs above still require access to the demo site; use the distribution link to install on another site.
