@@ -1,6 +1,6 @@
 # Ghostlight — Codegeist entry draft
 
-Status: IMPLEMENTATION BUILT, DEPLOYMENT PENDING. Not ready for final submission.
+Status: DEVELOPMENT DEPLOYMENT COMPLETE; LIVE INSTALLATION/TESTING PENDING. Not ready for final submission.
 
 Category: Apps for Software Teams
 
@@ -16,7 +16,7 @@ A facilitator selects a Jira incident, reviews its context, and starts a timebox
 
 ## Technology requirement
 
-The new implementation uses Atlassian Forge global-page modules, Custom UI, Forge bridge/resolvers, KVS persistence and Jira/Confluence APIs using the signed-in user's permissions. manifest.yml defines the modules, resource and scopes. The public static app alone does not meet this requirement. Registration, deployment and a judge installation link are pending developer authentication.
+The new implementation uses Atlassian Forge global-page modules, Custom UI, Forge bridge/resolvers, KVS persistence and Jira/Confluence APIs using the signed-in user's permissions. manifest.yml defines the modules, resource and scopes. The public static app alone does not meet this requirement. Registration and development deployment are complete, and Forge lint passes. Live installation, end-to-end verification and a production judge installation link remain pending.
 
 ## Existing-work disclosure
 

@@ -16,7 +16,7 @@ This is a separate Forge implementation of Ghostlight, targeting **Apps for Soft
 
 UI bundle builds successfully. Eight Forge domain/service tests pass using injected SDK adapters; fourteen original application tests also pass. Tests verify lifecycle, account isolation, revoked source permissions, completion gates, allowed issue types, escaping and external-write/storage partial failure reporting. JavaScript syntax checks pass.
 
-**Not yet registered, deployed, installed, or tested against a live Atlassian site.** The Forge CLI has no authenticated developer session. `forge lint` stops at missing registered app details. `manifest.yml` intentionally has no invented app ID; `forge register` must supply a real one. No judge installation URL exists yet. Do not claim Codegeist eligibility or a working Forge installation until these steps are completed.
+**Registered and deployed to the Forge development environment on November 29, 2026.** Official `forge lint` passed with no issues. App ID: `9375a2c9-92c1-4725-abf6-a195e379fba7`. A Forge demo site is being provisioned. Installation and live Jira/Confluence acceptance testing remain pending. No production judge installation URL exists yet.
 
 ## Local build
 
