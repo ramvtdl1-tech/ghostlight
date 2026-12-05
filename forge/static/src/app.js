@@ -1,8 +1,9 @@
+import {makeCall} from './bridge-call.js';
 import {invoke,router} from '@forge/bridge';
 const $=id=>document.getElementById(id);let busy=false,current=null,screen='home';
 const e=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 function note(text,error=false){$('notice').textContent=text;$('notice').classList.toggle('error',error);}
-async function call(name,payload={}){const result=await invoke(name,payload);if(!result?.ok)throw Error(result?.error||'Atlassian did not return a valid response.');return result.data;}
+const call=makeCall(invoke);
 async function run(fn){if(busy)return;busy=true;document.querySelectorAll('button').forEach(b=>b.disabled=true);try{await fn();}catch(error){note(error.message||'Unable to connect to Forge. Open Ghostlight from the Apps menu inside your Atlassian site.',true);}finally{busy=false;document.querySelectorAll('button').forEach(b=>b.disabled=false);}}
 function button(text,fn,secondary=false){const b=e('button',text,secondary?'secondary':'');b.type='button';b.onclick=()=>run(fn);return b;}
 function field(form,name,label,type='input',value=''){const l=e('label',label),n=e(type);n.name=name;n.value=value;if(type!=='select'){n.maxLength=4000;if(type==='input')n.maxLength=120;}l.append(n);form.append(l);return n;}

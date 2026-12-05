@@ -1,6 +1,6 @@
 # Ghostlight Codegeist demo — approximately 4 minutes
 
-Record the actual Forge app and resulting Jira/Confluence artifacts. Use only seeded or non-sensitive test data. Upload the recording to YouTube as public or unlisted, without a password. Do not imply this script itself is a recording.
+Record the actual Forge app and resulting Jira/Confluence artifacts. Use only seeded or non-sensitive test data. Upload the recording to YouTube as public, without a password. Do not imply this script itself is a recording.
 
 ## 0:00–0:25 — Problem and purpose
 
@@ -34,7 +34,7 @@ Publish once and open the actual page. For an existing completed exercise, show 
 
 ## 3:15–3:55 — Architecture and honest scope
 
-“Ghostlight uses Forge global-page modules, Custom UI, bridge resolvers and KVS. Ownership comes from authenticated server context, and source issue access is checked again. Nine Forge tests cover lifecycle, permissions, escaping, partial-write reporting and actual SDK resolver wiring. No external AI integration is claimed. The standalone Ghostlight concept began during this competition period; this entry adds the Forge backend and Jira/Confluence workflow.”
+“Ghostlight uses Forge global-page modules, Custom UI, bridge resolvers and KVS. Ownership comes from authenticated server context, and source issue access is checked again. Twelve Forge tests cover lifecycle, permissions, escaping, partial-write reporting and actual SDK resolver wiring. No external AI integration is claimed. The standalone Ghostlight concept began during this competition period; this entry adds the Forge backend and Jira/Confluence workflow.”
 
 Show forge/manifest.yml and passing tests briefly.
 

@@ -14,9 +14,9 @@ This is a separate Forge implementation of Ghostlight, targeting **Apps for Soft
 
 ## Current validation status
 
-UI bundle builds successfully. Nine Forge tests and fourteen original application tests pass. Forge tests cover lifecycle, account isolation, revoked source permissions, completion gates, issue types, escaping, partial-write reporting and real SDK resolver wiring.
+UI bundle builds successfully. Twelve Forge tests pass (rechecked December 6, 2026). Fourteen original application tests passed during the earlier standalone validation. Forge tests cover lifecycle, account isolation, revoked source permissions, completion gates, issue types, escaping, partial-write reporting and real SDK resolver wiring.
 
-Production version 2.1.0 is installed in Jira and Confluence. On November 29, 2026 the live app read seeded issue ITS-6264, persisted a rehearsal/timeline/review, created follow-up ITS-6265 and published Confluence page 3244034. Cross-user and revoked-permission cases are covered by injected tests, not live second-user testing. Public distribution is enabled for Jira and Confluence; the submission video remains pending.
+Production version 2.2.0 was deployed on December 4–5, 2026; the app is installed in Jira and Confluence. On November 29, 2026 the live app read seeded issue ITS-6264, persisted a rehearsal/timeline/review, created follow-up ITS-6265 and published Confluence page 3244034. Cross-user and revoked-permission cases are covered by injected tests, not live second-user testing. Public distribution is enabled for Jira and Confluence. Devpost displayed “Project submitted!” on December 5, 2026. The public video is an edited partial walkthrough; complete success footage and a fresh judge-site installation check remain outstanding.
 
 ## Local build
 
@@ -82,10 +82,21 @@ All app data remains within Forge storage and Atlassian APIs. No external egress
 
 ## Deployment update — November 29, 2026
 
-Registered app: 9375a2c9-92c1-4725-abf6-a195e379fba7. `forge lint` passes. Version 2.0.0 deployed to development; production is now version 2.1.0. Production installed successfully in both Jira and Confluence on the official demo site `one-atlas-stha.atlassian.net` (expires February 27, 2027). No payment method was added.
+Registered app: 9375a2c9-92c1-4725-abf6-a195e379fba7. `forge lint` passes. Version 2.0.0 deployed to development; production was version 2.1.0 at this verification date (subsequently updated to 2.2.0). Production installed successfully in both Jira and Confluence on the official demo site `one-atlas-stha.atlassian.net` (expires February 27, 2027). No payment method was added.
 
 Installed Jira app: https://one-atlas-stha.atlassian.net/jira/apps/9375a2c9-92c1-4725-abf6-a195e379fba7/6df4125d-a4db-4cd5-ae95-eeb1a032c2df
 
 Installed Confluence app: https://one-atlas-stha.atlassian.net/wiki/apps/9375a2c9-92c1-4725-abf6-a195e379fba7/6df4125d-a4db-4cd5-ae95-eeb1a032c2df/ghostlight
 
 Live acceptance testing succeeded for Jira context, exercise persistence, timeline/review, follow-up creation and Confluence publishing. The earlier CDN DNS failure was resolved. The live SDK import failure was corrected and regression tested. Distribution is enabled for Jira and Confluence. The actual signed both-product installation link is saved in the Devpost story and private judge field. Installed-site URLs above still require access to the demo site; use the distribution link to install on another site.
+
+## Submission and verification update — December 6, 2026
+
+- Devpost confirmed submission on December 5: https://devpost.com/software/ghostlight-hdvam9
+- Current public video: https://youtu.be/qcA7YpGwEJI — edited partial walkthrough with incomplete-success-footage disclosure.
+- Twelve Forge tests pass, the Custom UI bundles, and the official Forge lint check reports no issues on December 6.
+- Version 2.2.0 adds a 30-second UI request timeout. A timed-out write may still succeed; check the exercise and destination product before repeating it.
+- The existing live site opened as connected on December 6. A new incident inspection stalled in the existing browser session; no new successful write or fresh-site installation is claimed from that attempt.
+- See [JUDGING_GUIDE.md](JUDGING_GUIDE.md) for installation and a reproducible walkthrough.
+
+Submission success does not certify eligibility or complete functional demonstration. Keep the current disclosure until replacement footage shows the real successful workflow.
